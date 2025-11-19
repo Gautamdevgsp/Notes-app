@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-mongoose.connect("mongodb://localhost:27017/notes");
+mongoose.connect("mongodb+srv://gautamsharma5144_db_user:G6YkC5Fm7JyxQmBo@notes-cluster.2izpgrj.mongodb.net/?appName=Notes-cluster");
 
 
 const NoteSchema = new mongoose.Schema({
