@@ -8,6 +8,9 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+app.get('/', () =>{
+    res.send("hello from server");
+}
 app.post('/api/notes', async (req, res) => {
     try {
         const newNote = new Note(req.body);
